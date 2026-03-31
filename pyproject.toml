@@ -16,4 +16,4 @@ dependencies = [
 ]
 
 [project.scripts]
-psqlcrud = "psql_crud_tool.main:main"
+psqlcrud = "crud_postgres.crud:main"
