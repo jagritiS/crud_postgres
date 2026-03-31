@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psql-crud-tool"
+version = "0.1.0"
+description = "Interactive PostgreSQL CRUD CLI tool"
+authors = [
+    { name = "Jagriti Srivastava" }
+]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "psycopg2-binary"
+]
+
+[project.scripts]
+psqlcrud = "psql_crud_tool.main:main"
